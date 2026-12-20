@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 500 100" version="1.1" xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve"
+     style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.358489,0,0,0.358489,-6.731564,-19.032235)">
+        <g transform="matrix(2.690469,0,0,2.690469,120.655734,-803.350712)">
+            <text kerning="0" x="108.192px" y="390.027px" style="font-family:'Poppins';font-weight:700;font-size:58.333px;font-kerning:none;">SQD Studios</text>
+        </g>
+        <g transform="matrix(1.062648,0,0,1.188844,-1.686717,1.084507)">
+            <clipPath id="_clip1">
+                <path d="M134.461,110.419L337.934,72.128L95.726,156.723L327.248,172.306L107.747,190.561L323.241,217.275L109.528,225.289L317.898,250"/>
+            </clipPath>
+            <g clip-path="url(#_clip1)">
+                <g transform="matrix(2.625035,-0,-0,2.346387,19.257866,43.744755)">
+                    <use xlink:href="#_Image2" x="29.13" y="12.097" width="93px" height="76px"/>
+                </g>
+            </g>
+            <g transform="matrix(2.625035,-0,-0,2.346387,19.257866,43.744755)">
+            </g>
+        </g>
+    </g>
+    <defs>
+        <image id="_Image2" width="93px" height="76px" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCABMAF0DAREAAhEBAxEB/8QAGQABAQADAQAAAAAAAAAAAAAAAwcAAQYC/8QAGRABAQEBAQEAAAAAAAAAAAAAAgABIRED/8QAGwEBAQEBAQEBAQAAAAAAAAAAAwEABgQCBQf/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A5m/VfwllmZZnoGz5tMDaCtODUVpwaitMDUdpwaitODUVpgajtMTywrXEwuoZZmzntnzaYGw7Tg1FacGorTg1FaYGo7Tg1FacGwrTA1FaYnlR2uDgdY2c9slpgbCtMDUVpwajtODUVpgaitODUdpwbCtMDUVpwaitMTyo7U+zPbzuvtKDYdpwaitMDUVpwaitODUdpgaitODYVpwaitMDUVpwajtMTyw7U8BvO6+04NR2nBqK0wNRWnBsK04N9DtMDYVpwaitODUVpgaitODYdpieVHangN53X2nBqK04NRWmBsO04NRWnBqK0wNRWnBqO04NRWmBsO04NRWmJ5UVqeA3ndhacGorTA2FacGo7Tg1FaYGorTg1FacGorTA2HacGorTg1HaYnlRWp4Ded19pwbDtMDUVpwaitODUdpgbCtODUVpwaitMDUdpwaitODUVpieWHangN53X2nBqO0wNRWnBqK0wNhWnBqK04NR2nBqO0wNRWnBqK04NhWmJ5UVqdjMvO7G04zKiphmVFTjMsK0/zysHTDKipxmVHTDMsK04yoqcZlRUwyorTnM8qO1//Z"/>
+    </defs>
+</svg>
