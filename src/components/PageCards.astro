@@ -42,7 +42,7 @@ const pages: Page[] = (await getCollection(Astro.locals.starlightRoute.entry.col
                 <LinkCard
                         title={(p.group ? "🗃️ " : "") + p.title}
                         description={p.description ?? (p.group ? "(documentation group)" : undefined)}
-                        href={"/docs" + p.href}
+                        href={p.href}
                 />
         ))
     }
