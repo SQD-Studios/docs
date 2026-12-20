@@ -11,13 +11,13 @@
     "format": "prettier . --write"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.41.11",
+    "@astrojs/starlight": "^0.43.3",
     "@astrojs/starlight-tailwind": "^5.0.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.3",
-    "astro-contributors": "^0.9.0",
-    "sharp": "^0.34.5",
-    "starlight-sidebar-topics": "^0.8.0",
-    "tailwindcss": "^4.3.3"
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "astro-contributors": "^0.10.2",
+    "sharp": "^0.35.6",
+    "starlight-sidebar-topics": "^0.9.0",
+    "tailwindcss": "^4.3.5"
   }
 }

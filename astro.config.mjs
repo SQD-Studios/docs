@@ -11,7 +11,7 @@ export default defineConfig({
     base: 'docs/',
     integrations: [
         starlight({
-            favicon: 'favicon.ico',
+            favicon: 'favicon.svg',
             disable404Route: true,
             plugins: [
                 starlightSidebarTopics([
@@ -118,7 +118,7 @@ export default defineConfig({
                     },
                 )
             ],
-            title: 'SQD Studios Documentation',
+            title: '',
             components: {
                 Footer: './src/components/overrides/Footer.astro',
                 Banner: './src/components/overrides/Banner.astro',
@@ -135,7 +135,7 @@ export default defineConfig({
                 './src/fonts/font-face.css',
             ],
             logo: {
-                src: './src/assets/SQDStudios.webp',
+                src: './src/assets/banner.svg',
             },
             social: [
                 {
