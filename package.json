@@ -16,6 +16,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.2",
     "astro-contributors": "^0.10.2",
+    "cloudflare": "^7.5.0",
     "sharp": "^0.35.6",
     "starlight-sidebar-topics": "^0.9.0",
     "tailwindcss": "^4.3.5"
