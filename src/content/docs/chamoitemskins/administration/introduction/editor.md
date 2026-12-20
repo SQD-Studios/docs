@@ -48,16 +48,15 @@ This shares a lot of things with creating a new skin. You can edit these things:
 - Categories
 - Rarity (If Enabled)
 
-But you can see a big red button, so what can it be? That's the skin deletion dialog. Let's see it in action
-
-![Delete Skin](./assets/delete-skin.gif)
+But you can see a big red button, so what can it be? That's the skin deletion dialog. Judging by its name we can
+understand that it deletes the skin!
 
 ## Explanations for skin settings
 
 ### Skin ID
 
-The Skin ID is used for internal actions, where the skin object can't be passed. We recommend you not changing this (
-Especially manually through the config). The recommended name format is the _Skin Name_ in lowercase and replace spaces
+The Skin ID is used for internal actions, where the skin object can't be passed. We recommend you not changing this
+(Especially manually through the config). The recommended name format is the _Skin Name_ in lowercase and replace spaces
 with "_"
 
 ### Skin Name
@@ -67,7 +66,8 @@ The Skin Name, is the name of the skin used to display the item in the GUIs. It 
 ### The Model ID
 
 The model id is the identifier of the "Item Model". The default namespace is "chamoitemskins", but you can change it by
-adding your own in the start like: "yournamespace:yourmodel". You can put the namespace as "nexo:", to make the plugin use a nexo item
+adding your own in the start like: "yournamespace:yourmodel". You can put the namespace as "nexo:", to make the plugin
+use a nexo item
 
 ### The Categories
 

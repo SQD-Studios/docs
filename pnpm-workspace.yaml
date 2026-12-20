@@ -1,13 +1,10 @@
 patchedDependencies:
   '@astrojs/starlight': patches/@astrojs__starlight.patch
 
-onlyBuiltDependencies:
-  - esbuild
-  - sharp
-
 allowBuilds:
   esbuild: true
   sharp: true
+  workerd: true
 
 minimumReleaseAgeExclude:
   - astro@7.2.9
