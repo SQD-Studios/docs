@@ -8,7 +8,7 @@ import starlightSidebarTopics from 'starlight-sidebar-topics'
 // https://astro.build/config
 export default defineConfig({
   site: 'https://sqdstudios.github.io',
-  base: 'docs/',
+  base: '/',
 
   integrations: [
       starlight({
@@ -147,7 +147,7 @@ export default defineConfig({
               {
                   icon: 'seti:java',
                   label: 'Javados',
-                  href: '/docs/nu/javadocs/selection'
+                  href: '/nu/javadocs/selection'
               },
               {
                   icon: 'discord',
