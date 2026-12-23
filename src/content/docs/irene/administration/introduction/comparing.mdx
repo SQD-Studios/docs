@@ -1,0 +1,92 @@
+---
+title: Comparing with other plugins
+description: How does Irene compare with other plugins in the market?
+---
+
+Irene is made with performance and configuration in mind,
+so why don't we see how it compares with other plugins in the market
+
+# Features
+
+❌ Means not included<br></br>
+✅ Means included<br></br>
+⚠️ Means experimental<br></br>
+`~` Means kinda <br></br>
+
+|                         | Irene | ZelChat | Chat Control          | Interactive Chat      | Carbon Chat                 | LPC |
+|-------------------------|-------|---------|-----------------------|-----------------------|-----------------------------|-----|
+| Folia Support           | ✅    | ✅      | ⚠️                    | ✅                    | ✅                          | ❌  |
+| MiniMessage Support     | ✅    | ✅      | ❌                    | ❌                    | ✅                          | ❌  |
+| Moderation              | ✅    | ✅      | ✅                    | ❌                    | `~` (Simple Regex Mathcing) | ❌  |
+| Formats                 | ✅    | ✅      | ✅                    | ❌                    | ✅                          | ✅  |
+| Channels                | ✅    | ❌      | ✅                    | ❌                    | ✅                          | ❌  |
+| [item] Placeholder      | ✅    | ✅      | `~` (Custom JS, slow) | ✅                    | ✅                          | ❌  |
+| [inv]/[ec] Placeholders | ⚠️    | ✅      | `~` (Custom JS, slow) | ✅                    | ❌                          | ❌  |
+| Parties                 | ❌    | ❌      | ❌                    | ❌                    | ✅                          | ❌  |
+| Cross Server            | ✅    | ❌      | `~`                   | ✅                    | ✅                          | ❌  |
+| Mentions                | ✅    | ❌      | ❌                    | ✅                    | ✅                          | ❌  |
+| Private Messages        | ✅    | ✅      | ✅                    | ❌                    | ✅                          | ❌  |
+| Ignore                  | ✅    | ✅      | ✅                    | ❌                    | ✅                          | ❌  |
+| Scheduled Broadcasts    | ✅    | ✅      | ✅                    | ❌                    | ❌                          | ❌  |
+| Open Source             | ✅    | ❌      | ❌                    | ✅                    | ✅                          | ✅  |
+| Free                    | ✅    | ❌      | ❌                    | ✅                    | ✅                          | ✅  |
+| Join/Leave Messages     | ✅    | ❌      | ✅                    | ❌                    | ❌                          | ❌  |
+| Emojis                  | ✅    | ✅      | ❌                    | `~` (Custom keywords) | ?                           | ❌  |
+<div style="display: flex; justify-content: center; font-size: 0.75rem;">
+    Do you believe something in this list is not true? You can open an issue on the docs GitHub page
+</div>
+
+# Performance
+
+:::note
+
+Every stress test here except the Irene one has been done by a third party,
+which you can find [here](https://zelchat.zeltuv.com/competitors/why-zelchat#performances)
+which that also means we cannot share those spark profile report files
+
+The third party said this for these
+benchmarks: `The stress test has been conducted with 200 bots spamming 6 mentions and all the renders features`
+so we tried recreating this exact scenario
+
+:::
+
+But the features don't matter if the performance is bad, so let's see the benchmarks
+
+### Irene
+
+This stress test has been conducted by 200 players spamming this message:
+`@Chamogelastos @Notch @Zurum30319 @dontplaycracked @Air-conditioned @hife @three :Chamogelastos: :ender_pearl:`
+
+[Irene Profile Link](https://drive.google.com/file/d/1IhUahQ8lWNy1-wPQH6SMBYDWwqfO0sCI/view?usp=sharing)
+
+![Irene Spark Profile](./assets/irene-spark.png)
+
+<div style="display: flex; justify-content: center; font-size: 0.75rem;">
+    Very small performance issues by external factors, being bottlenecked by paper, and logging being on another thread
+    with no lag and very fast
+</div>
+
+### Chat Control Red
+
+![ccr](./assets/ccr.png)
+
+<div style="display: flex; justify-content: center; font-size: 0.75rem;">
+    Heavy usage on the Main Thread, using the Bukkit
+    Scheduler (With no Folia support), chat feels laggy and hard to configure
+</div>
+
+### InteractiveChat
+
+![interactive-chat](./assets/interactive-chat.png)
+
+<div style="display: flex; justify-content: center; font-size: 0.75rem;">
+    Massive Scheduler and CPU Usage, chat feels laggy, some were messages skipped and long to configure
+</div>
+
+### ZelChat
+
+![zelchat](./assets/zelchat.png)
+
+<div style="display: flex; justify-content: center; font-size: 0.75rem;">
+    Incredibly Fast with 0% usage, no messages skipped and smooth chat
+</div>

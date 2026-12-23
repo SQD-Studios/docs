@@ -111,6 +111,34 @@ export default defineConfig({
                                 }
                             ],
                         },
+                        {
+                            label: 'Irene',
+                            id: "irene",
+                            link: '/irene',
+                            items: [
+                                {
+                                    label: "Administration",
+                                    items: [
+                                        {
+                                            label: "Introduction",
+                                            items: [
+                                                'irene/administration/introduction/installing',
+                                                'irene/administration/introduction/understanding',
+                                                'irene/administration/introduction/configuring',
+                                                'irene/administration/introduction/comparing'
+                                            ],
+                                        },
+                                        {
+                                            label: "Commands and permissions",
+                                            items: [
+                                                'irene/administration/commands/commands',
+                                                'irene/administration/commands/permissions',
+                                            ],
+                                        },
+                                    ]
+                                },
+                            ],
+                        },
 
                     ], {
                         exclude: [
